@@ -1,9 +1,9 @@
 ## Hi there 👋
 
+I am Pratik, engineering student with skills in backend development and cloud technologies.
+I have about 6 months of industry experience including internships, freelance work and sponsored projects. 
+I have worked on 2 industry sponsored projects so far. 
 <!--
-**Pratik-911/pratik-911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
