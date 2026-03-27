@@ -3,6 +3,7 @@
 I am Pratik, engineering student with skills in backend development and cloud technologies.  
 I have about 6 months of industry experience including internships, freelance work and sponsored projects.  
 I have worked on 2 industry sponsored projects so far.   
+Some repos are private due to signed NDAs
 <!--
 
 - 🔭 I’m currently working on ...
