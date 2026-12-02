@@ -101,7 +101,7 @@ I build **production backend systems** and **AI-integrated platforms** for start
 
 <h3 align="center">Happenium</h3>
 <p align="center">
-  <a href="https://github.com/Pratik-911/Happenium">
+  <a href="https://github.com/Pratik-911/Happenium-Platform">
     <img src="https://img.shields.io/badge/Event_Platform-Multi--Round_System-FF6B6B?style=for-the-badge&logo=eventbrite&logoColor=white" />
   </a>
 </p>
@@ -121,7 +121,7 @@ I build **production backend systems** and **AI-integrated platforms** for start
 
 <h3 align="center">Mandai</h3>
 <p align="center">
-  <a href="https://github.com/Pratik-911/Mandai">
+  <a href="https://github.com/Pratik-911/Mandai-Platform">
     <img src="https://img.shields.io/badge/Grocery_Delivery-Hyperlocal_Platform-4CAF50?style=for-the-badge&logo=uber-eats&logoColor=white" />
   </a>
 </p>
